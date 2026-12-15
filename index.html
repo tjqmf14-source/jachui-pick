@@ -6,6 +6,14 @@
 <title>자취픽 · 자취 · 오피스텔 살림 꿀템 큐레이션</title>
 <meta name="description" content="자취·오피스텔 살림에 진짜 도움이 되는 물건을 골라 소개합니다. 이번 주 원룸 수납 3종 — 13cm 틈새 선반·31cm 슬림서랍장·철제 트롤리.">
 <meta name="theme-color" content="#EB6B35">
+<!-- Google tag (gtag.js) · 자취픽 GA4 (속성: 자취픽 jachui.pick) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VQPH7N4R88"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-VQPH7N4R88');
+</script>
 <meta property="og:type" content="website">
 <meta property="og:title" content="자취픽 · 원룸 수납 큐레이션">
 <meta property="og:description" content="자취·오피스텔 살림에 진짜 도움이 되는 물건을 골라 소개합니다. 이번 주 원룸 수납 3종.">
@@ -442,5 +450,59 @@
   </footer>
 
 </div>
+
+<!-- GA4 클릭 추적: 상품 카드·블로그 카드·인스타 버튼 클릭을 product_click 이벤트로 전송 -->
+<script>
+(function () {
+  function sectionOf(el) {
+    var cards = el.closest ? el.closest('.cards') : null;
+    var node = cards ? cards.previousElementSibling : null;
+    while (node && !(node.classList && node.classList.contains('section-head'))) {
+      node = node.previousElementSibling;
+    }
+    var h2 = node ? node.querySelector('h2') : null;
+    return h2 ? h2.textContent.trim() : '';
+  }
+
+  function itemIdOf(href) {
+    var m = href.match(/\/vp\/products\/(\d+)/);
+    if (m) return m[1];
+    m = href.match(/link\.coupang\.com\/a\/([A-Za-z0-9_-]+)/);
+    if (m) return m[1];
+    return href.replace(/^https?:\/\//, '').split('?')[0];
+  }
+
+  function track(a) {
+    if (typeof gtag !== 'function') return;
+    var href = a.href || '';
+    if (!href) return;
+    var h3 = a.querySelector('h3');
+    var rankEl = a.querySelector('.rank');
+    var tagEl = a.querySelector('.tag');
+    var isFollow = a.classList.contains('follow');
+    var isCoupang = /coupang\.com/.test(href);
+    var host = '';
+    try { host = new URL(href).hostname; } catch (e) { host = ''; }
+
+    gtag('event', 'product_click', {
+      item_id: itemIdOf(href),
+      item_name: h3 ? h3.textContent.trim() : a.textContent.trim(),
+      item_category: isFollow ? 'instagram' : (isCoupang ? 'coupang' : 'blog'),
+      section: isFollow ? '인스타그램' : sectionOf(a),
+      rank: rankEl ? rankEl.textContent.trim() : '',
+      badge: tagEl ? tagEl.textContent.trim() : '',
+      link_url: href,
+      link_domain: host,
+      outbound: isCoupang,
+      transport_type: 'beacon'
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a.card, a.follow') : null;
+    if (a) track(a);
+  }, true);
+})();
+</script>
 </body>
 </html>
