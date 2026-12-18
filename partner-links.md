@@ -1,17 +1,18 @@
 # 자취픽 쿠팡 파트너스 링크 기록
 
 파트너스 ID: `AF4542277` · 링크 페이지: https://tjqmf14-source.github.io/jachui-pick/
-최종 갱신: 2026-12-18 (책상·멀티탭 케이블 정리 편 · 직링크 사용, 단축 링크 미발급)
+최종 갱신: 2026-12-18 (책상·멀티탭 케이블 정리 편 · 단축 링크 3종 반영 완료)
 
-## 오늘의 추천 · 책상·멀티탭 케이블 정리 3종 (2026-12-18 · 직링크 · 단축 링크 발급 전)
+## 오늘의 추천 · 책상·멀티탭 케이블 정리 3종 (2026-12-18 · 단축 링크 반영 완료)
 
 | 순위 | 상품명 | 가격대 | 상품 직링크 | 단축 링크(link.coupang.com) |
 |---|---|---|---|---|
-| 1 | 코멧 멀티탭 케이블 정리함, 화이트 (대형) | 6~7천 원대 | https://www.coupang.com/vp/products/5417829821 | (미발급) |
-| 2 | 엔더 벨크로 케이블 타이 50개 | 3~5천 원대 | https://www.coupang.com/vp/products/8034588083 | (미발급) |
-| 3 | 아이앤트 케이블 선정리 클립 홀더 30개 (투명) | 8~9천 원대 | https://www.coupang.com/vp/products/6142720061 | (미발급) |
+| 1 | 코멧 멀티탭 케이블 정리함, 화이트 (대형) | 6~7천 원대 | https://www.coupang.com/vp/products/5417829821 | https://link.coupang.com/a/jAheKtee5s |
+| 2 | 엔더 벨크로 케이블 타이 50개 | 3~5천 원대 | https://www.coupang.com/vp/products/8034588083 | https://link.coupang.com/a/jAhfUKpDxZ |
+| 3 | 아이앤트 케이블 선정리 클립 홀더 30개 (투명) | 8~9천 원대 | https://www.coupang.com/vp/products/6142720061 | https://link.coupang.com/a/jAhgRzgM3w |
 
-- 사용자가 폰에서 단축 링크를 발급해 주면 블로그 3곳 CTA(구글·티스토리·워드프레스)·`index.html` 카드의 `href`만 교체하면 된다.
+- 세 링크 모두 리다이렉트 페이지에서 `lptag=AF4542277`·각 `productId`(5417829821 / 8034588083 / 6142720061) 일치 확인(2026-12-18 22:21 KST).
+- 링크 페이지 `index.html`·블로그 3곳(구글·티스토리·워드프레스) CTA `href` 교체 완료.
 
 ## 지난 추천 · 욕실 하수구 3종 (단축 링크 반영 완료 2026-12-16)
 
